@@ -5,7 +5,7 @@ On this day, I met with my project partner to explore AI models and determine th
 - Overview of popular AI models like GPT-4, BERT, and Transformers.
 - Evaluation of models for natural language processing and risk analysis.
 
-##08.12.2024 - Initial Experiment with BERT and BioBERT Models
+-Initial Experiment with BERT and BioBERT Models
 Today, we started experimenting with the BERT and BioBERT models to explore their capabilities in the field of medical text processing. These models, based on the deep language processing revolution, are designed for tasks such as text classification, predicting textual responses, and more. Using them in our project could potentially streamline risk analysis in healthcare institutions.
 
 Steps Taken:
