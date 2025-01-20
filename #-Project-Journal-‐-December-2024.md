@@ -1,18 +1,20 @@
-## 08.12.2024 - Meeting with the Partner - AI Research and Model Selection for the Project
-On this day, I met with my project partner to explore AI models and determine the best ones for our project. We researched models that could help with risk analysis in the medical field, focusing on how to apply them effectively for decision-making and improving outcomes.
+**15.01.2025 - Meeting with Project Partner**  
+On this day, I had a meeting with my project partner to discuss and work on the initial draft of the project proposal. We focused on structuring the document and refining key elements to ensure clarity and completeness.
 
-**Key points from the meeting:**
-- Overview of popular AI models like GPT-4, BERT, and Transformers.
-- Evaluation of models for natural language processing and risk analysis.
+**Key points from the meeting:**  
+- Reviewed the initial project proposal draft.  
+- Discussed objectives, methodologies, and deliverables.  
+- Explored potential AI models for analysis.  
+- Planned the next steps for proposal improvement.
 
--Initial Experiment with BERT and BioBERT Models
-Today, we started experimenting with the BERT and BioBERT models to explore their capabilities in the field of medical text processing. These models, based on the deep language processing revolution, are designed for tasks such as text classification, predicting textual responses, and more. Using them in our project could potentially streamline risk analysis in healthcare institutions.
+---
 
-Steps Taken:
+**20.01.2025 - Meeting with Mentor and Client**  
+During this meeting, we reviewed the project proposal with our mentor and client. Several key aspects were discussed, and recommendations were made to enhance the project's direction and methodology.
 
-We loaded the BioBERT model from the transformers library and began tokenizing and processing medical text.
-We tested the model on basic medical text (patient’s medical history) and considered the need for further customization to better fit the project’s requirements.
-Challenges Encountered:
-
-The high execution time of the model, which makes it challenging for real-time usage.
-We obtained general results, but the model needs to be fine-tuned to meet the specific needs of medical risk analysis.
+**Key points from the meeting:**  
+- Reviewed the project proposal and suggested improvements.  
+- Discussed potential tools for risk analysis, including PASTA.  
+- Considered STPA vs. CAST methodologies for risk assessment.  
+- Outlined a plan of action and next steps for project development.  
+- Defined the approach to move forward effectively.
