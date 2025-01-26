@@ -19,14 +19,16 @@ During this meeting, we reviewed the project proposal with our mentor and client
 - Outlined a plan of action and next steps for project development.  
 - Defined the approach to move forward effectively.
 
+---
+
 **26.01.2025 - Meeting with Project Partner**
 Today, I had a meeting with my project partner to review the progress and refine our project proposal. We focused on incorporating insights from the tools we evaluated and ensuring that our approach aligns with the project objectives.
 
 **Key points from the meeting:**
 
--Analyzed the capabilities and limitations of the IntellAgent tool.
--Refined the project proposal by adding findings from the tool evaluation.
--Addressed technical challenges related to API configuration and dependencies.
--Planned further testing and research on AI-based tools for risk assessment.
--Discussed next steps for enhancing the proposal and implementation strategy.
+- Analyzed the capabilities and limitations of the IntellAgent tool.
+- Refined the project proposal by adding findings from the tool evaluation.
+- Addressed technical challenges related to API configuration and dependencies.
+- Planned further testing and research on AI-based tools for risk assessment.
+- Discussed next steps for enhancing the proposal and implementation strategy.
 
